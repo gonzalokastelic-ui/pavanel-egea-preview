@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <!-- Política de seguridad: solo corre el código de este sitio. Si se suma un servicio externo (mapa, analítica), hay que autorizarlo acá. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://images.unsplash.com; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Pavanel Egea Propiedades · Inmobiliaria, desarrollos y estudio jurídico</title>
+  <meta name="description" content="Compra, venta y alquiler de casas y departamentos, desarrollos propios y asesoramiento jurídico inmobiliario. Pavanel Egea Propiedades.">
+  <meta name="theme-color" content="#161f29">
+  <meta property="og:title" content="Pavanel Egea Propiedades">
+  <meta property="og:description" content="Imaginando un futuro junto a vos. Inmobiliaria, desarrollos y estudio jurídico.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:url" content="https://pavanelegea.com/">
+  <meta property="og:image" content="https://pavanelegea.com/img/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pavanelegea.com/">
+  <link rel="icon" type="image/png" href="img/isotipo.png">
+  <link rel="apple-touch-icon" href="img/isotipo.png">
+
+  <link rel="preload" as="font" type="font/woff2" href="fonts/urbanist-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/source-sans-3-normal.woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/fonts.css?v=2">
+  <!-- ?v=N: subir el número al publicar cambios, así nadie ve una versión vieja en caché -->
+  <link rel="stylesheet" href="css/styles.css?v=17">
+  <script src="js/boot.js?v=1"></script>
+</head>
+<body>
+
+  <!-- Iconos: Phosphor Icons (Light), licencia MIT -->
+  <svg class="sprite" width="0" height="0" aria-hidden="true">
+    <symbol id="i-close" viewBox="0 0 256 256" fill="currentColor"><path d="M204.24,195.76a6,6,0,1,1-8.48,8.48L128,136.49,60.24,204.24a6,6,0,0,1-8.48-8.48L119.51,128,51.76,60.24a6,6,0,0,1,8.48-8.48L128,119.51l67.76-67.75a6,6,0,0,1,8.48,8.48L136.49,128Z"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 256 256" fill="currentColor"><path d="M216,74H30V48a6,6,0,0,0-12,0V208a6,6,0,0,0,12,0V174H242v34a6,6,0,0,0,12,0V112A38,38,0,0,0,216,74ZM30,86h76v76H30Zm88,76V86h98a26,26,0,0,1,26,26v50Z"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 256 256" fill="currentColor"><path d="M240,98H206V96a6,6,0,0,0-6-6H136a6,6,0,0,0-6,6v2H62V52A14,14,0,0,1,76,38,14.47,14.47,0,0,1,90.12,49.19a6,6,0,1,0,11.76-2.38A26.32,26.32,0,0,0,76,26,26,26,0,0,0,50,52V98H16a6,6,0,0,0-6,6v40a54.06,54.06,0,0,0,54,54h2v18a6,6,0,0,0,12,0V198H178v18a6,6,0,0,0,12,0V198h2a54.06,54.06,0,0,0,54-54V104A6,6,0,0,0,240,98Zm-98,4h52v36H142Zm92,42a42,42,0,0,1-42,42H64a42,42,0,0,1-42-42V110H130v34a6,6,0,0,0,6,6h64a6,6,0,0,0,6-6V110h28Z"/></symbol>
+    <symbol id="i-area" viewBox="0 0 256 256" fill="currentColor"><path d="M214,48V88a6,6,0,0,1-12,0V54H168a6,6,0,0,1,0-12h40A6,6,0,0,1,214,48ZM88,202H54V168a6,6,0,0,0-12,0v40a6,6,0,0,0,6,6H88a6,6,0,0,0,0-12Zm120-40a6,6,0,0,0-6,6v34H168a6,6,0,0,0,0,12h40a6,6,0,0,0,6-6V168A6,6,0,0,0,208,162ZM88,42H48a6,6,0,0,0-6,6V88a6,6,0,0,0,12,0V54H88a6,6,0,0,0,0-12Z"/></symbol>
+    <symbol id="i-door" viewBox="0 0 256 256" fill="currentColor"><path d="M232,218H206V40a14,14,0,0,0-14-14H64A14,14,0,0,0,50,40V218H24a6,6,0,0,0,0,12H232a6,6,0,0,0,0-12ZM62,40a2,2,0,0,1,2-2H192a2,2,0,0,1,2,2V218H62Zm104,92a10,10,0,1,1-10-10A10,10,0,0,1,166,132Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 256 256" fill="currentColor"><path d="M128,66a38,38,0,1,0,38,38A38,38,0,0,0,128,66Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,128,130Zm0-112a86.1,86.1,0,0,0-86,86c0,30.91,14.34,63.74,41.47,94.94a252.32,252.32,0,0,0,41.09,38,6,6,0,0,0,6.88,0,252.32,252.32,0,0,0,41.09-38c27.13-31.2,41.47-64,41.47-94.94A86.1,86.1,0,0,0,128,18Zm0,206.51C113,212.93,54,163.62,54,104a74,74,0,0,1,148,0C202,163.62,143,212.93,128,224.51Z"/></symbol>
+    <symbol id="i-photos" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H72A14,14,0,0,0,58,56V74H40A14,14,0,0,0,26,88V200a14,14,0,0,0,14,14H184a14,14,0,0,0,14-14V182h18a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM70,56a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2v67.57L204.53,110.1a14,14,0,0,0-19.8,0l-21.42,21.41L117.9,86.1a14,14,0,0,0-19.8,0L70,114.2ZM186,200a2,2,0,0,1-2,2H40a2,2,0,0,1-2-2V88a2,2,0,0,1,2-2H58v82a14,14,0,0,0,14,14H186Zm30-30H72a2,2,0,0,1-2-2V131.17l36.58-36.58a2,2,0,0,1,2.83,0l49.66,49.66a6,6,0,0,0,8.49,0l25.65-25.66a2,2,0,0,1,2.83,0l22,22V168A2,2,0,0,1,216,170ZM162,84a10,10,0,1,1,10,10A10,10,0,0,1,162,84Z"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 256 256" fill="currentColor"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 256 256" fill="currentColor"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM208.58,62,128,135.86,47.42,62ZM216,194H40a2,2,0,0,1-2-2V69.64l86,78.78a6,6,0,0,0,8.1,0L218,69.64V192A2,2,0,0,1,216,194Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 256 256" fill="currentColor"><path d="M128,82a46,46,0,1,0,46,46A46.06,46.06,0,0,0,128,82Zm0,80a34,34,0,1,1,34-34A34,34,0,0,1,128,162ZM176,26H80A54.06,54.06,0,0,0,26,80v96a54.06,54.06,0,0,0,54,54h96a54.06,54.06,0,0,0,54-54V80A54.06,54.06,0,0,0,176,26Zm42,150a42,42,0,0,1-42,42H80a42,42,0,0,1-42-42V80A42,42,0,0,1,80,38h96a42,42,0,0,1,42,42ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 256 256" fill="currentColor"><path d="M186.68,146.63l-32-16a6,6,0,0,0-6,.38L133,141.46A42.49,42.49,0,0,1,114.54,123L125,107.33a6,6,0,0,0,.38-6l-16-32A6,6,0,0,0,104,66a38,38,0,0,0-38,38,86.1,86.1,0,0,0,86,86,38,38,0,0,0,38-38A6,6,0,0,0,186.68,146.63ZM152,178a74.09,74.09,0,0,1-74-74,26,26,0,0,1,22.42-25.75l12.66,25.32-10.39,15.58a6,6,0,0,0-.54,5.63,54.43,54.43,0,0,0,29.07,29.07,6,6,0,0,0,5.63-.54l15.58-10.39,25.32,12.66A26,26,0,0,1,152,178ZM128,26A102,102,0,0,0,38.35,176.69L26.73,211.56a14,14,0,0,0,17.71,17.71l34.87-11.62A102,102,0,1,0,128,26Zm0,192a90,90,0,0,1-45.06-12.08,6.09,6.09,0,0,0-3-.81,6.2,6.2,0,0,0-1.9.31L40.65,217.88a2,2,0,0,1-2.53-2.53L50.58,178a6,6,0,0,0-.5-4.91A90,90,0,1,1,128,218Z"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 256 256" fill="currentColor"><path d="M204.24,148.24l-72,72a6,6,0,0,1-8.48,0l-72-72a6,6,0,0,1,8.48-8.48L122,201.51V40a6,6,0,0,1,12,0V201.51l61.76-61.75a6,6,0,0,1,8.48,8.48Z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera -->
+  <header class="nav" id="nav">
+    <div class="nav__bar wrap">
+      <a href="#inicio" class="nav__logo" aria-label="Pavanel Egea Propiedades, inicio">
+        <img class="logo-light" src="img/logo-horizontal-light.png" alt="Pavanel Egea Propiedades" width="1284" height="500">
+        <img class="logo-dark" src="img/logo-horizontal.png" alt="" width="1284" height="500" aria-hidden="true">
+      </a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#propiedades">Propiedades</a>
+        <a href="#desarrollos">Desarrollos</a>
+        <a href="#estudio">Estudio jurídico</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#contacto" class="btn btn--sand btn--sm nav__cta">
+        <span>Consultar</span>
+      </a>
+      <!-- Hamburguesa con etiqueta visible: el ícono solo no siempre se entiende -->
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu">
+        <span class="burger__lines" aria-hidden="true"><i></i><i></i></span>
+        <span class="burger__label">Menú</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú mobile -->
+  <div class="menu" id="menu" hidden>
+    <nav class="menu__links" aria-label="Menú mobile">
+      <a href="#propiedades">Propiedades</a>
+      <a href="#desarrollos">Desarrollos</a>
+      <a href="#estudio">Estudio jurídico</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--wa" data-wa href="https://wa.me/5491167693116">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>
+        <span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- Portada: bloque azul de marca + foto (como el cartel del manual) -->
+    <section class="hero" id="inicio" aria-label="Presentación">
+      <div class="hero__panel">
+        <div class="hero__content">
+          <h1 class="hero__title">Imaginando un futuro junto a vos.</h1>
+          <p class="hero__lead">Venta y alquiler de propiedades, desarrollos propios y un estudio jurídico que revisa los papeles antes de que firmes.</p>
+          <div class="hero__ctas">
+            <a href="#propiedades" class="btn btn--sand btn--lg">
+              <span>Ver propiedades</span>
+              <!-- Única flecha de la página: indica que el botón baja al listado -->
+              <svg aria-hidden="true"><use href="#i-arrow-down"/></svg>
+            </a>
+            <a href="#contacto" class="hero__link">Consultar</a>
+          </div>
+        </div>
+        <!-- Motivo de marca: las líneas horizontales del isotipo (los pisos del edificio) -->
+        <div class="floors hero__floors" aria-hidden="true"></div>
+      </div>
+      <div class="hero__media">
+        <!-- Imagen principal en el HTML con prioridad alta: es lo primero que se pinta (LCP) -->
+        <img src="img/desarrollos/miller-3165/fachada-noche.jpg" srcset="img/desarrollos/miller-3165/fachada-noche-800.jpg 800w, img/desarrollos/miller-3165/fachada-noche.jpg 1600w" sizes="(max-width: 900px) 100vw, max(58vw, 130vh)" width="1600" height="1131" alt="Fachada de Miller 3165 de noche, con los balcones iluminados" fetchpriority="high">
+        <a class="hero__credit" href="desarrollo.html?d=miller-3165">Miller 3165, Villa Urquiza <small>(render)</small></a>
+      </div>
+    </section>
+
+    <!-- Qué hacemos: un renglón por área, separados por líneas como los pisos del isotipo -->
+    <section class="section section--paper" id="servicios" aria-labelledby="serv-title">
+      <div class="wrap pisos">
+        <h2 id="serv-title" class="h2 reveal">En qué te podemos ayudar</h2>
+        <ul class="pisos__list reveal" role="list">
+          <li><a class="piso piso--main" href="#propiedades">
+            <h3>Inmobiliaria</h3>
+            <p>Venta y alquiler de casas y departamentos. También tasamos tu propiedad.</p>
+            <span class="piso__go">Ver propiedades</span>
+          </a></li>
+          <li><a class="piso" href="#desarrollos">
+            <h3>Desarrollos</h3>
+            <p>Proyectos propios para vivir o invertir, con sus unidades y planos.</p>
+            <span class="piso__go">Ver desarrollos</span>
+          </a></li>
+          <li><a class="piso" href="#estudio">
+            <h3>Estudio jurídico</h3>
+            <p>Contratos, boletos, sucesiones y estudio de títulos.</p>
+            <span class="piso__go">Ver el estudio</span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Propiedades -->
+    <section class="section section--paper section--tight-top" id="propiedades" aria-labelledby="prop-title">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2 id="prop-title" class="h2">Propiedades disponibles</h2>
+          <p class="head__lead">Tocá una propiedad para ver todas las fotos, los datos y la ubicación.</p>
+          <p class="demo-note" data-demo-note hidden>Contenido de ejemplo: fotos, precios y datos se reemplazan por los reales antes de publicar.</p>
+        </div>
+
+        <!-- Filtros. Las opciones de tipo, ubicación, ambientes, antigüedad y características
+             las arma js/main.js con las propiedades cargadas: nunca hay una opción sin resultados. -->
+        <div class="filters reveal" id="filtros">
+          <div class="filters__bar">
+            <button type="button" class="btn btn--navy filters__open" id="filtrosAbrir" aria-haspopup="dialog">
+              <svg aria-hidden="true"><use href="#i-filter"/></svg>
+              <span>Filtrar</span>
+              <span class="filters__badge" id="filtrosN" hidden></span>
+            </button>
+            <p class="filters__count" id="propCount" aria-live="polite"></p>
+          </div>
+
+          <form class="fpanel" id="filtrosPanel" aria-label="Filtros de propiedades">
+            <div class="fpanel__head">
+              <h3 class="fpanel__title">Filtrar propiedades</h3>
+              <button type="button" class="fpanel__close" id="filtrosCerrar" aria-label="Cerrar filtros"><svg><use href="#i-close"/></svg></button>
+            </div>
+            <!-- Un desplegable por filtro; js/main.js arma las opciones con las propiedades cargadas -->
+            <div class="fpanel__body">
+              <div class="fdrops" id="fdrops"></div>
+            </div>
+            <div class="fpanel__foot">
+              <button type="button" class="fpanel__clear" id="filtrosLimpiar">Limpiar filtros</button>
+              <button type="button" class="btn btn--sand fpanel__done" id="filtrosVer"><span>Ver propiedades</span></button>
+            </div>
+          </form>
+        </div>
+
+        <!-- En el celular el panel de filtros se abre como una hoja aparte -->
+        <dialog class="fsheet" id="filtrosDlg" aria-label="Filtrar propiedades"></dialog>
+
+        <noscript><p class="demo-note">Para ver las propiedades hay que activar JavaScript en el navegador. También podés escribirnos a pavanelegea@gmail.com.</p></noscript>
+        <div class="grid-props" id="propGrid"></div>
+        <div class="empty" id="propEmpty" hidden>
+          <p>No hay propiedades con esos filtros por ahora.</p>
+          <button type="button" class="fpanel__clear" data-limpiar>Limpiar filtros</button>
+          <a class="btn btn--ghost-dark" data-wa data-wa-msg="¡Hola! Estoy buscando una propiedad y no encontré lo que necesito en la web." href="https://wa.me/5491167693116">
+            <span>Contanos qué buscás</span><span class="btn__icon"><svg><use href="#i-wa"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desarrollos -->
+    <section class="section section--tint" id="desarrollos" aria-labelledby="dev-title">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2 id="dev-title" class="h2">Nuestros desarrollos</h2>
+          <p class="head__lead">Mirá las imágenes, las unidades y los planos. Por precios y disponibilidad, escribinos.</p>
+        </div>
+        <div class="devs" id="devList"></div>
+      </div>
+    </section>
+
+    <!-- Estudio jurídico -->
+    <section class="section section--paper" id="estudio" aria-labelledby="est-title">
+      <div class="wrap estudio">
+        <div class="estudio__media reveal">
+          <div class="estudio__photo">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1100&q=70" alt="Firma de documentos en una operación inmobiliaria" loading="lazy">
+          </div>
+        </div>
+        <div class="estudio__text">
+          <div class="reveal">
+            <h2 id="est-title" class="h2">Estudio jurídico: revisamos los papeles antes de que firmes</h2>
+            <p class="head__lead">Si vas a comprar, vender o alquilar, el estudio lee el contrato o el boleto y te explica qué estás firmando.</p>
+          </div>
+          <ul class="services" role="list">
+            <li class="reveal"><div><h3>Compraventa y boletos</h3><p>Redacción y revisión de reservas, boletos y acompañamiento hasta la escritura.</p></div></li>
+            <li class="reveal"><div><h3>Contratos de alquiler</h3><p>Contratos claros y ajustados a la normativa vigente, para propietarios e inquilinos.</p></div></li>
+            <li class="reveal"><div><h3>Sucesiones y títulos</h3><p>Tramitación de sucesiones, estudio de títulos y regularización dominial.</p></div></li>
+            <li class="reveal"><div><h3>Asesoramiento a inversores</h3><p>Análisis legal de desarrollos, fideicomisos y compras en pozo.</p></div></li>
+          </ul>
+          <div class="estudio__ctas reveal">
+            <a class="btn btn--navy" data-wa="estudio" href="https://wa.me/5491144178848">
+              <svg aria-hidden="true"><use href="#i-wa"/></svg>
+              <span>Consultar al estudio por WhatsApp</span>
+            </a>
+            <a class="estudio__alt" href="#contacto" data-motivo="Asesoría legal">Dejar mi consulta por escrito</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section--contact" id="contacto" aria-labelledby="con-title">
+      <div class="wrap contact">
+        <div class="contact__intro reveal">
+          <h2 id="con-title" class="h2">Contanos qué necesitás</h2>
+          <p class="head__lead">Escribinos por WhatsApp o completá el formulario y te contactamos.</p>
+
+          <div class="direct">
+            <a class="direct__item direct__item--wa" data-wa href="https://wa.me/5491167693116">
+              <span class="direct__ic"><svg><use href="#i-wa"/></svg></span>
+              <span><b>WhatsApp inmobiliaria</b><small data-wa-num>11 6769-3116</small></span>
+            </a>
+            <a class="direct__item direct__item--wa" data-wa="estudio" href="https://wa.me/5491144178848">
+              <span class="direct__ic"><svg><use href="#i-wa"/></svg></span>
+              <span><b>WhatsApp estudio jurídico</b><small data-wa-num="estudio">11 4417-8848</small></span>
+            </a>
+            <a class="direct__item" data-ig href="https://www.instagram.com/pavanelegeapropiedades/" target="_blank" rel="noopener">
+              <span class="direct__ic"><svg><use href="#i-ig"/></svg></span>
+              <span><b>Instagram</b><small data-ig-user>@pavanelegeapropiedades</small></span>
+            </a>
+            <a class="direct__item" data-mail href="mailto:pavanelegea@gmail.com">
+              <span class="direct__ic"><svg><use href="#i-mail"/></svg></span>
+              <span><b>Email</b><small data-mail-text>pavanelegea@gmail.com</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__form reveal">
+          <form class="form" id="form" method="post" action="contacto.php" novalidate>
+            <div class="form__state" id="formOk" hidden>
+              <span class="form__ok"><svg><use href="#i-check"/></svg></span>
+              <h3 id="formOkTitle" tabindex="-1">¡Gracias! Recibimos tu consulta.</h3>
+              <p id="formOkText">Te vamos a contactar con los datos que dejaste. Si es urgente, escribinos por WhatsApp.</p>
+              <button type="button" class="btn btn--ghost" id="formAgain"><span>Enviar otra consulta</span></button>
+            </div>
+
+            <div class="form__fields" id="formFields">
+              <h3 class="form__title">Dejanos tu consulta</h3>
+              <div class="field">
+                <input id="f-nombre" name="nombre" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" maxlength="120" placeholder=" " required>
+                <label for="f-nombre">Nombre y apellido</label>
+                <p class="field__err" id="f-nombre-err" hidden></p>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" enterkeyhint="next" maxlength="40" placeholder=" ">
+                  <label for="f-tel">Teléfono (opcional)</label>
+                </div>
+                <div class="field">
+                  <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="160" placeholder=" " required>
+                  <label for="f-email">Email</label>
+                  <p class="field__err" id="f-email-err" hidden></p>
+                </div>
+              </div>
+              <div class="field field--select">
+                <select id="f-motivo" name="motivo">
+                  <option>Comprar una propiedad</option>
+                  <option>Alquilar una propiedad</option>
+                  <option>Vender o alquilar mi propiedad</option>
+                  <option>Desarrollos / inversión</option>
+                  <option>Asesoría legal</option>
+                  <option>Otro</option>
+                </select>
+                <label for="f-motivo">Motivo</label>
+              </div>
+              <div class="field">
+                <textarea id="f-msg" name="mensaje" rows="4" maxlength="4000" placeholder=" " required></textarea>
+                <label for="f-msg">Tu consulta</label>
+                <p class="field__err" id="f-msg-err" hidden></p>
+              </div>
+              <!-- Trampa anti-spam: oculto para las personas. El nombre no coincide con datos que el navegador autocompleta -->
+              <input type="text" name="sitio_web" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <p class="form__err" id="formErr" role="alert" hidden></p>
+              <button type="submit" class="btn btn--sand btn--block" id="formBtn">
+                <span>Enviar consulta</span>
+              </button>
+              <p class="form__note" id="formDemoNote" hidden>Formulario en modo demostración: todavía no envía consultas.</p>
+              <p class="form__note">Tus datos solo se usan para responder tu consulta.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-vertical-light.png" alt="Pavanel Egea Propiedades" width="788" height="698" loading="lazy">
+        <p>Imaginando un futuro junto a vos.</p>
+      </div>
+      <nav class="footer__col" aria-label="Secciones">
+        <h2 class="footer__h">Secciones</h2>
+        <a href="#propiedades">Propiedades</a>
+        <a href="#desarrollos">Desarrollos</a>
+        <a href="#estudio">Estudio jurídico</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer__col">
+        <h2 class="footer__h">Contacto</h2>
+        <a data-wa href="https://wa.me/5491167693116">WhatsApp inmobiliaria</a>
+        <a data-wa="estudio" href="https://wa.me/5491144178848">WhatsApp estudio jurídico</a>
+        <a data-ig href="https://www.instagram.com/pavanelegeapropiedades/" target="_blank" rel="noopener">Instagram</a>
+        <a data-mail href="mailto:pavanelegea@gmail.com"><span data-mail-text>pavanelegea@gmail.com</span></a>
+      </div>
+    </div>
+    <div class="wrap footer__legal">
+      <span>© <span id="year">2026</span> Pavanel Egea Propiedades. Todos los derechos reservados.</span>
+      <span id="matricula" hidden></span>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-float" id="waFloat" data-wa href="https://wa.me/5491167693116" aria-label="Consultar por WhatsApp">
+    <span class="wa-float__tip">Consultar por WhatsApp</span>
+    <span class="wa-float__btn"><svg><use href="#i-wa"/></svg></span>
+  </a>
+
+  <script src="js/data.js?v=11"></script>
+  <script src="js/main.js?v=15"></script>
+</body>
+</html>

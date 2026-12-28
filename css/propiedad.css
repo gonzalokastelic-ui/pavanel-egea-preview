@@ -1,0 +1,113 @@
+/* Página de una propiedad
+   Usa los colores, tipografías y componentes de styles.css
+   y el botón de tour (.dtour) de desarrollo.css. */
+
+.page-prop { background: var(--paper); }
+.pdet { padding-top: calc(var(--nav-h) + env(safe-area-inset-top) + 16px); padding-bottom: clamp(64px, 9vw, 120px); }
+
+.pdet__top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.pdet__back, .pdet__share { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; color: var(--navy); }
+.pdet__back svg { font-size: 18px; }
+.pdet__share { text-decoration: underline; text-underline-offset: 5px; text-align: right; }
+@media (hover: hover) and (pointer: fine) { .pdet__back:hover, .pdet__share:hover { color: var(--navy-950); } }
+
+/* Fotos y detalle a la izquierda; título, precio y consulta a la derecha, siempre a la vista */
+.pdet__grid { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(320px, 1fr); grid-template-rows: auto 1fr; grid-template-areas: "gal side" "body side"; gap: 0 clamp(28px, 4vw, 56px); align-items: start; }
+.pdet__gal { grid-area: gal; min-width: 0; }
+.pdet__side { grid-area: side; height: 100%; }
+.pdet__body { grid-area: body; min-width: 0; }
+
+/* Galería */
+.gallery { position: relative; overflow: hidden; border-radius: var(--r-card); background: var(--navy-950); }
+.gallery__track { display: flex; aspect-ratio: 3 / 2; max-height: calc(100vh - var(--nav-h) - 190px); min-height: 320px; width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.gallery__track::-webkit-scrollbar { display: none; }
+.gallery__slide { flex: 0 0 100%; width: 100%; height: 100%; scroll-snap-align: center; cursor: zoom-in; }
+.gallery__slide img { width: 100%; height: 100%; object-fit: contain; }
+.gallery__slide:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+.gallery__nav { position: absolute; top: 50%; translate: 0 -50%; display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-ctrl); font-size: 20px; color: #fff; background: rgba(22,31,41,.78); transition: background-color .2s var(--ease), opacity .2s; }
+.gallery__nav:focus-visible { outline: 3px solid #fff; outline-offset: 0; box-shadow: 0 0 0 6px var(--navy-950); }
+@media (hover: hover) and (pointer: fine) { .gallery__nav:hover { background: var(--navy-600); } }
+.gallery__nav:active:not([aria-disabled="true"]) { background: var(--navy-600); }
+.gallery__nav[hidden] { display: none; }
+.gallery__nav[aria-disabled="true"] { opacity: .4; cursor: not-allowed; }
+.gallery__nav--prev { left: 12px; }
+.gallery__nav--next { right: 12px; }
+.gallery__count, .gallery__zoom { position: absolute; bottom: 12px; padding: 4px 10px; border-radius: var(--r-tag); font-size: .85rem; font-weight: 600; color: #fff; background: rgba(22,31,41,.82); pointer-events: none; }
+.gallery__count { left: 12px; font-variant-numeric: tabular-nums; }
+.gallery__zoom { right: 12px; }
+.gallery__thumbs { position: relative; display: flex; gap: 8px; padding: 10px 6px; margin: 0 -6px; overflow-x: auto; scrollbar-width: none; }
+.gallery__thumbs::-webkit-scrollbar { display: none; }
+.gallery__thumbs button { flex: none; width: 84px; height: 62px; overflow: hidden; border-radius: 6px; opacity: .6; transition: opacity .2s var(--ease); }
+.gallery__thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.gallery__thumbs button:focus-visible { opacity: 1; }
+@media (hover: hover) and (pointer: fine) { .gallery__thumbs button:hover { opacity: 1; } }
+.gallery__thumbs button[aria-current="true"] { opacity: 1; border: 3px solid var(--navy); }
+
+/* Título, precio y consulta */
+.pinfo { position: sticky; top: calc(var(--nav-h) + env(safe-area-inset-top) + 20px); display: flex; flex-direction: column; gap: 14px; }
+.pinfo__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip--navy { background: var(--navy); color: #fff; }
+.pinfo__title { font-size: clamp(1.7rem, 2.5vw, 2.3rem); line-height: 1.12; text-wrap: balance; }
+.pinfo__place { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 1.05rem; }
+.pinfo__place svg { font-size: 20px; }
+.pinfo__money { padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.pinfo__price { font-family: var(--font-display); font-size: clamp(1.9rem, 2.8vw, 2.4rem); font-weight: 700; line-height: 1.15; color: var(--navy-950); }
+.pinfo__price small { font-family: var(--font-body); font-size: 1rem; font-weight: 500; color: var(--muted); }
+.pinfo__exp { margin-top: 4px; color: var(--muted); }
+.pinfo__ctas { display: grid; gap: 10px; }
+.pinfo__ctas .btn { width: 100%; padding: 0 16px; }
+.pinfo__ctas svg { font-size: 20px; }
+.pinfo__tour { display: flex; flex-wrap: wrap; gap: 0 24px; }
+/* Con el botón verde de la página a la vista, el flotante sobra (visibility también lo saca del teclado) */
+.wa-float.is-spare { visibility: hidden; opacity: 0; }
+/* El botón de tour, sobre fondo claro */
+.page-prop .dtour { margin-top: 0; color: var(--navy); }
+.page-prop .dtour__ic { box-shadow: inset 0 0 0 1.5px var(--navy); }
+.page-prop .dtour small { background: var(--paper-2); color: var(--muted); }
+.page-prop .dtour.is-soon { color: var(--muted); }
+.page-prop .dtour.is-soon .dtour__ic { box-shadow: inset 0 0 0 1.5px #8b97a4; }
+
+/* Detalle */
+.pdet__body section { padding: clamp(28px, 3.5vw, 40px) 0; border-top: 1px solid var(--line); }
+.pdet__body section:first-child { margin-top: 14px; }
+.pdet__body section:last-child { padding-bottom: 0; }
+.pdet__h { margin-bottom: 18px; font-size: 1.5rem; }
+.pdet__p { max-width: 68ch; font-size: 1.05rem; }
+.pdata { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 20px; }
+.pdata div { display: grid; grid-template-columns: 28px 1fr; column-gap: 10px; align-items: center; }
+.pdata svg { grid-row: span 2; align-self: start; margin-top: 2px; font-size: 26px; color: var(--navy); }
+.pdata dt { grid-column: 2; grid-row: 2; color: var(--muted); font-size: .92rem; line-height: 1.3; }
+.pdata dd { grid-column: 2; grid-row: 1; margin: 0; font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; line-height: 1.3; color: var(--navy-950); }
+.pfeats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 24px; }
+.pfeats li { align-items: flex-start; font-size: 1.02rem; }
+.pfeats svg { font-size: 18px; margin-top: 4px; }
+.pplans { display: grid; gap: 12px; }
+.pplan { display: block; width: 100%; overflow: hidden; padding: 16px; border-radius: var(--r-card); background: #fff; box-shadow: inset 0 0 0 1px var(--line); cursor: zoom-in; }
+.pplan img { width: 100%; height: clamp(240px, 60vw, 420px); object-fit: contain; }
+@media (hover: hover) and (pointer: fine) { .pplan:hover { box-shadow: inset 0 0 0 1px var(--navy-600); } }
+.pdet__addr { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 20px; font-size: 1.1rem; font-weight: 600; }
+.pdet__addr svg { margin-top: 4px; font-size: 20px; color: var(--navy); }
+
+/* Propiedad no disponible */
+.pnf { min-height: 70vh; padding: calc(var(--nav-h) + clamp(56px, 10vw, 120px)) 0 64px; }
+.pnf__cta { margin-top: 28px; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .pdet { padding-top: calc(var(--nav-h) + env(safe-area-inset-top) + 6px); }
+  .pdet__top { margin-bottom: 4px; }
+  .pdet__grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "gal" "side" "body"; }
+  .pinfo { position: static; padding: 12px 0 28px; }
+}
+@media (max-width: 640px) {
+  /* Fotos de borde a borde */
+  .gallery { margin-inline: calc(var(--gutter) * -1); border-radius: 0; }
+  .gallery__track { aspect-ratio: 1; max-height: 62vh; max-height: 62svh; min-height: 0; }
+  .gallery__thumbs button { width: 72px; height: 54px; }
+  .pdata { grid-template-columns: repeat(2, 1fr); gap: 20px 12px; }
+  .pfeats { grid-template-columns: 1fr; }
+}
+@media (forced-colors: active) {
+  .gallery, .gallery__nav, .pplan { border: 1px solid; }
+  .pdata svg { color: CanvasText; }
+}
